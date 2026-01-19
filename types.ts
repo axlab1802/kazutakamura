@@ -3,6 +3,7 @@ export interface Product {
   name: string;
   price: number;
   image: string;
+  comment?: string;
 }
 
 export interface Service {

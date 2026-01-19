@@ -3,34 +3,30 @@ import { Product, Service, NavItem } from './types';
 export const HERO_IMAGE = "https://lh3.googleusercontent.com/aida-public/AB6AXuArkNXJwUneTBF2fXgawyk1ApTGnaUeNCATLzOuiOv8jbEo0I3vv_W7kirSW7r16R2Ljz2gakb0GqrPbPWmzfa_8HjNX1t1y-idjg_KXs1sw0ehqnNGNorbEpsTR6XvoUxFLJE6JDavABYzyKRiVZMtaSE8IoFvvhWk5LsMeKQ7WnqMGmTqxJVZJjzShU5Ug0ikOZR_m98oOihuoMRZhQnP2dERbCk3kibXodFicxYZU6DW2bLcxUXVCaXkJ5Ss-fjFS9CiptuBW5aH";
 
 export const DESIGNER_INFO = {
-  name: "kazu☆Takamura",
-  role: "Chief Designer",
+  name: "KAZUHIRO TAKAMURA",
+  role: "高村 和広",
   qualification: "フラワーデザイナー１級",
-  hobbies: ["天体観測", "ドラム"],
-  description: "自然の星の巡りと、リズムの鼓動。その両方からインスピレーションを受けた独自のアレンジメントで、あなたの想いを形にします。",
-  // Placeholder image resembling a creative professional. Please replace with the specific attached image URL if hosted.
-  image: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=1780&auto=format&fit=crop"
+  hobbies: ["カートレース", "天体観測", "ドラム"],
+  description: "千葉県海上郡飯岡町飯岡中学卒業後は進学せずに自動車整備工場で働く。バンド活動で知り合った方と結婚し、女の子２人を育て上げる。嫁さんの勧めで高卒認定の資格を取り、現在はフラワーデザイナーの資格をとって奥様と花屋を営んでいます。ガソリンスタンドのバイト、大型トラックのドライバー、牛丼屋の深夜アルバイト、など、いろいろな仕事をしながら、立派に生きています。",
+  image: "/assets/kazutakamura.png"
 };
 
-export const RECOMMENDED_PRODUCTS: Product[] = [
-  {
-    id: 'p1',
-    name: 'ローズ・ソレス',
-    price: 12800,
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDU_pSsyXeUMAcVRJhvzlG41g9Dl1ViwN4wLw2VG-75PzfxJhJDtW9s3f3D9yh3h7BIrlUWevFi8DfD1j7Jf9KOncQ-3OWJMXiIMR6reV_FtzZ5VV0U476va-G_3AXJxVz52tCXCFU0ZC6WYDRa7JmKnOLTi3M_EMzs1eOfVvEaJLHHQcgNz5gnpprAmD-AvJexISzAnGAuD7lz9l8eOPoSF34_kQj2S7c0MdUikFXETCIxIIW0GbNbDxyoKgz6Fh23MWxiYF37LPWN"
-  },
-  {
-    id: 'p2',
-    name: 'ガーデン・セージ',
-    price: 14300,
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDwT-nAodnHcmMxot3O88CYU8IOW6xXneYrs7dFdbC2XFcT7E4Jn-Fyf7z1Q40pVchb8vARweOgc-7oQc03ZbEQGrlTq-5xAFynXaBVAEixf1-R-xFamPhuzWUh2gNhZu5JQtRgJ_xvRS8fQqas-_-kuXkzdZbR6nh3Tvbr5iknjOL1mqEMIdKPbr_p0YS8ea0iXL8KDODUGmKlU7hE1UxDwuBdug6QG0wgx5hnpsKOsE4rtA9eBsGXVvEcryHl1bVY3JnkhkfnHdkg"
-  },
-  {
-    id: 'p3',
-    name: 'クリーム・エレガンス',
-    price: 18000,
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBeSiep8uibwnb127KU38_Gj9bZeWiW8HaSFOL5gvwhSnnZCOhH1Xb0rOy0sPpJ4-NBfUCN9V9W0GxSilEnDkkVcydkf56-PDDGsN37onisb1LOUgVDD_7GMit_mWk43ziaXpQPGy3vziSTzTgIEL4VuAw5zRecAlpmZ8WFyEzfnTJxn5Xl3IsqWLW4Sc_dNeHaGWsCPHvp6FRaKn8pJVF3iTurYLQrVD0cEn6JFmnLLxk4RJpit__sI3QZ9WcJ5XtUXauwDTc_iMo6"
-  }
+export const WORKS: Product[] = [
+  { id: 'w1', name: '始まりの朝', price: 0, image: "/assets/1.JPG", comment: "夜明け前の静けさから、太陽が昇る瞬間の力強さを表現しました。" },
+  { id: 'w2', name: '陽だまりの旋律', price: 0, image: "/assets/2.JPG", comment: "柔らかな光の中で、花たちが楽しげに歌っているようなリズムを感じてください。" },
+  { id: 'w3', name: '風のささやき', price: 0, image: "/assets/3.JPG", comment: "草原を吹き抜ける風のように、爽やかで優しい気持ちになれるアレンジです。" },
+  { id: 'w4', name: '静寂の森', price: 0, image: "/assets/4.JPG", comment: "深い森の奥で、ひっそりと息づく生命の神秘をイメージしました。" },
+  { id: 'w5', name: '情熱の鼓動', price: 0, image: "/assets/5.JPG", comment: "内側から湧き上がる熱い想いを、鮮やかな赤で表現した自信作です。" },
+  { id: 'w6', name: '純白の誓い', price: 0, image: "/assets/6.JPG", comment: "汚れのない純粋な心。大切な人への変わらぬ愛を込めて。" },
+  { id: 'w7', name: '夕暮れの詩', price: 0, image: "/assets/7.JPG", comment: "一日の終わりに訪れる、切なくも美しい黄昏時を花に託して。" },
+  { id: 'w8', name: '春の足音', price: 0, image: "/assets/8.JPG", comment: "厳しい冬を越えて、新しい命が芽吹く喜びを感じてほしい。" },
+  { id: 'w9', name: '秋の彩り', price: 0, image: "/assets/9.JPG", comment: "深まる秋の豊かさと、落ち着いた大人の時間を演出します。" },
+  { id: 'w10', name: '冬の夜想曲', price: 0, image: "/assets/10.JPG", comment: "澄み渡る冬の夜空の下、静かに想いを馳せる時間のために。" },
+  { id: 'w11', name: '星空の記憶', price: 0, image: "/assets/11.JPG", comment: "趣味の天体観測で見た、あの美しい星々の煌めきを花束に。" },
+  { id: 'w12', name: '光の舞踏', price: 0, image: "/assets/12.JPG", comment: "スポットライトを浴びて踊るように、華やかでドラマチックな空間を。" },
+  { id: 'w13', name: '大地の恵み', price: 0, image: "/assets/13.JPG", comment: "土の匂い、自然の温もり。野にある花のような素朴な美しさを。" },
+  { id: 'w14', name: '永遠の絆', price: 0, image: "/assets/14.JPG", comment: "固く結ばれた絆は、どんな時も解けることはありません。" },
+  { id: 'w15', name: '未来への希望', price: 0, image: "/assets/15.JPG", comment: "前を向いて歩き出すあなたへ。明るい未来を照らす光となりますように。" }
 ];
 
 export const SERVICES: Service[] = [
